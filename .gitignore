@@ -1,0 +1,22 @@
+# Python / ML Pipeline
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Astro Frontend
+node_modules/
+web-app/dist/
+web-app/.astro/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Keep deployment-ready ML artifacts & visual reports tracked
+!ml-pipeline/artifacts/model_artifact.json
+!ml-pipeline/artifacts/cv_metrics.json
+!ml-pipeline/artifacts/reports/*.png
+!web-app/public/data/model_artifact.json
+!web-app/public/_headers

@@ -1,0 +1,10 @@
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/data/model_artifact.json
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
